@@ -1,4 +1,12 @@
-# Tailwind Notes
+# Introduction to Tailwind CSS
+
+✅ Button Examples  
+✅ Card Layout  
+✅ Navbar  
+✅ Grid Layout  
+✅ Hero Section  
+✅ Responsive Classes (sm:, md:, lg:, xl:)  
+✅ Notes on Core Concepts
 
 ## Core Concepts
 - Utility-first CSS framework
